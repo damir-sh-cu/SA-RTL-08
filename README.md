@@ -21,4 +21,6 @@
 
 Приёмка прототипа (ОМ4): [чек-лист и три решения](docs/acceptance-review.md).
 
+Бриф для нового продакта (ОМ4): [docs/brief.md](docs/brief.md).
+
 Исходные PDF ОМ1 и ОМ2 — в [materials](materials/).
