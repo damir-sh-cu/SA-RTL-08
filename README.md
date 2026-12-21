@@ -19,4 +19,6 @@
 
 [Задача на прототип](docs/task.md) · [Как работает сервис](docs/design.md) · [Как принимаем работу](docs/acceptance.md)
 
+Приёмка прототипа (ОМ4): [чек-лист и три решения](docs/acceptance-review.md).
+
 Исходные PDF ОМ1 и ОМ2 — в [materials](materials/).
